@@ -1,0 +1,10 @@
+{
+  "name": "prompto",
+  "version": "1.0.0",
+  "description": "Prompt coach for Claude: checks, analyses and redesigns prompts, and explains every change so you learn prompt design as you go.",
+  "author": { "name": "Bo (Boaz)", "url": "https://beborderless.io/" },
+  "homepage": "https://github.com/borderlessismore/prompto-skill",
+  "repository": "https://github.com/borderlessismore/prompto-skill",
+  "license": "MIT",
+  "keywords": ["prompt-engineering", "prompts", "learning", "writing", "skills"]
+}

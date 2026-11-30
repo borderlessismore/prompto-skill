@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: system-prompt-deep-review
+expected_outcome: |
+  Deep mode: a scorecard, a prediction of how Claude will read the prompt, findings with quoted evidence, and a redesign. It identifies the brief-versus-detail contradiction and the shouting, and resolves both with priorities and plain reasons.

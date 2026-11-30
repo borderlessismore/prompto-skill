@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: vague-blog-prompt-fix
+expected_outcome: |
+  Prompto treats the text as a prompt to improve, not a task. It scores it low, returns a redesigned prompt with placeholders for unknowns such as audience and length, and a change log explaining each change.

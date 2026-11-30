@@ -1,0 +1,14 @@
+{
+  "name": "prompto-skill",
+  "owner": { "name": "Bo (Boaz)", "url": "https://beborderless.io/" },
+  "metadata": { "description": "Prompto: prompts, made presto." },
+  "plugins": [
+    {
+      "name": "prompto",
+      "source": "./",
+      "description": "Prompt coach for Claude: check, analyse, redesign and learn. Includes the onboarding sub-skill.",
+      "version": "1.0.0",
+      "author": { "name": "Bo (Boaz)", "url": "https://beborderless.io/" }
+    }
+  ]
+}
